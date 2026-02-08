@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<p class="content">我是网页内容</p>
+<button class="btn">点击调用应用的 showMsg 方法</button>
+<button class="btn2">点击调用应用的 printMsg 方法</button>
+<script>
+    function changeText(message) {
+        document.querySelector('.content').innerHTML = message
+
+        return '这是网页给你传的参数哦！！！'
+    }
+
+    document.querySelector('.btn').addEventListener('click', function() {
+        HarmonyOS.showMsg()
+    })
+
+    document.querySelector('.btn2').addEventListener('click', function() {
+        HarmonyOS.printMsg('我是printMsg给应用传的参数！！！')
+    })
+</script>
+</body>
+</html>

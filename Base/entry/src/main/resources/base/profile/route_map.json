@@ -1,0 +1,14 @@
+{
+  "routerMap": [
+    {
+      "name": "LoginPage",
+      "pageSourceFile": "src/main/ets/pages/03/views/LoginPage.ets",
+      "buildFunction": "LoginPageBuilder"
+    },
+    {
+      "name": "MyPage",
+      "pageSourceFile": "src/main/ets/pages/03/views/MyPage.ets",
+      "buildFunction": "MyPageBuilder"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "SecondApplicationAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "SecondApplicationAbility_label",
+      "value": "label"
+    }
+  ]
+}
